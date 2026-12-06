@@ -1,0 +1,10 @@
+fastapi
+uvicorn
+python-multipart
+yt-dlp
+pillow
+markdown
+weasyprint
+pypdf
+PySide6
+qrcode[pil]
